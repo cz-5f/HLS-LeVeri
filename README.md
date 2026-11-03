@@ -1,4 +1,4 @@
-# HLS-LeVeri
+# HLS-LeVeri Benchmark
 
 Official repository for **Shift-Left High-Level Synthesis Verification via Knowledge-Augmented LLM Agent**.
 <!-- 
